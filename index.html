@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>SPES- Software Solutions</title>
+</head>
+<body>
+    <!--Conttenedor principal de la aplicacion-->
+    <main class="container">
+       <section class="container__modal">
+             <!--Cabecera y menu de navegacion para version desktop de la aplicacion-->
+            <header class="header__desktop">
+                <article class="header__desktop__title">
+                    <h1 class="title__text">
+                        SPES
+                    </h1>
+                    <p class="subtitle__text">
+                        Siempre pensando en usted
+                    </p>
+                </article>
+                <nav class="header__desktop__navbar">
+                    <ul class="navbar__nav">
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">
+                                <img class="nav__img" src="public/icons/home.svg" alt="home__icon">
+                                <p>
+                                    Inicio
+                                </p>
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">
+                                <img class="nav__img" src="public/icons/archive.svg" alt="services__icon">
+                                <p>
+                                    Servicios
+                                </p>
+                            </a>
+                        </li>
+                        <li class="nav__item"> 
+                            <a href="#" class="nav__link">
+                                <img src="public/icons/folder2-open.svg" alt="projects__icon" class="nav__img">
+                                <p>
+                                    Proyectos
+                                </p>
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">
+                                <img src="public/icons/person-lines-fill.svg" alt="contacts__icon" class="nav__img">
+                                <p>
+                                    Contactos
+                                </p>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </header>
+
+            <!--Cabecera para la version mobile de la aplicacion-->
+            <header class="header__mobile">
+                <article class="header__mobile__title">
+                    <h1 class="title__text">
+                        SPES
+                    </h1>
+                    <img src="public/icons/list.svg" alt="menu__btn__open" class="title__menu__btn" id="mobile__menu__btn">
+                </article>
+                <nav class="navbar navbar--closed" id="mobile__navbar">
+                    <ul class="navbar__nav">
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">
+                                <img class="nav__img" src="public/icons/home.svg" alt="home__icon">
+                                <p>
+                                    Inicio
+                                </p>
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">
+                                <img class="nav__img" src="public/icons/archive.svg" alt="services__icon">
+                                <p>
+                                    Servicios
+                                </p>
+                            </a>
+                        </li>
+                        <li class="nav__item"> 
+                            <a href="#" class="nav__link">
+                                <img src="public/icons/folder2-open.svg" alt="projects__icon" class="nav__img">
+                                <p>
+                                    Proyectos
+                                </p>
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">
+                                <img src="public/icons/person-lines-fill.svg" alt="contacts__icon" class="nav__img">
+                                <p>
+                                    Contactos
+                                </p>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </header>
+            <!--COntenido general de la pagina web de servicios ventana principal-->
+            <section class="container__section">
+
+                <!--Articulo de presentacion inicial con vision mision y geoportal de localizacion de la empresa -->
+                <article class="presentation">
+                    <div class="presentation__content">
+                        <h1 class="presentation__content__title">
+                            Soluciones Digitales <span>Profesionales</span>
+                        </h1>
+                        <p class="presentation__content__text">
+                            En SPES combinamos innovación tecnológica con un compromiso inquebrantable de servicio, desarrollando soluciones que transforman ideas en realidad.
+                        </p>
+                        <div class="presentation__content__btns">
+                            <a href="#" class="presentation__content__btn services__btn">
+                                <img src="public/icons/archive.svg
+                                " alt="services__btn__icon" class="btn__img">
+                                Nuestros servicios
+                            </a>
+                            <a href="#" class="presentation__content__btn contacts__btn">
+                                <img src="public/icons/person-lines-fill.svg" alt="contacts__btn__img" class="btn__img">
+                                Contáctanos
+                            </a>
+                        </div>
+                    </div>
+                    <div class="presentation__location">
+                        <h1 class="presentation__location__title">
+                            ¿Dónde <span>encontrarnos</span>?
+                        </h1>
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3723.123456!2d-79.898!3d22.43826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sUniversidad%20Central%20Marta%20Abreu%20de%20Las%20Villas!5e0!3m2!1ses!2scu!4v1670000000000" 
+                            class="map-frame"
+                            allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </article>
+                
+                <!--Articulo para la presentacion de los servicios de la empresa-->
+                <article class="services">
+                    <div class="services__header">
+                        <h1 class="services__header__title">
+                            Nuestros <span>Servicios</span>
+                        </h1>
+                        <p class="services__header__description">
+                            Ofrecemos soluciones tecnológicas integrales adaptadas a las necesidades de tu negocio.
+                        </p>
+                    </div>
+                    <ul class="services__list">
+                        <li class="services__list__card">
+                            <figure class="services__card__img-container">
+                                <img src="public/icons/code-slash.svg" alt="card__image" class="services__card__img">
+                            </figure>
+                            <h2 class="services__card__title">
+                                Desarrollo Web
+                            </h2>
+                            <p class="services__card__description">
+                                Creación de sitios web responsivos, modernos y optimizados para todos los dispositivos, con enfoque en experiencia de usuario.
+                            </p>
+                        </li>
+                        <li class="services__list__card">
+                            <figure class="services__card__img-container">
+                                <img src="public/icons/database-check.svg" alt="card__image" class="services__card__img">
+                            </figure>
+                            <h2 class="services__card__title">
+                                Bases de Datos
+                            </h2>
+                            <p class="services__card__description">
+                                Diseño, implementación y gestión de sistemas de bases de datos eficientes, seguros y escalables para tu negocio.
+                            </p>
+                        </li>
+                        <li class="services__list__card">
+                            <figure class="services__card__img-container">
+                                <img src="public/icons/bar-chart.svg" alt="card__image" class="services__card__img">
+                            </figure>
+                            <h2 class="services__card__title">
+                                Soluciones de Negocio
+                            </h2>
+                            <p class="services__card__description">
+                                Sistemas de gestión empresarial personalizados que optimizan procesos y aumentan la productividad de tu organización.
+                            </p>
+                        </li>
+                        <li class="services__list__card">
+                            <figure class="services__card__img-container">
+                                <img src="public/icons/layers-half.svg" alt="card__image" class="services__card__img">
+                            </figure>
+                            <h2 class="services__card__title">
+                                Geoportales
+                            </h2>
+                            <p class="services__card__description">
+                                Aplicaciones y páginas web con integración de capas de datos geográficos, mapas y geolocalización. 
+                            </p>
+                        </li>
+                        <li class="services__list__card">
+                            <figure class="services__card__img-container">
+                                <img src="public/icons/phone.svg" alt="card__image" class="services__card__img">
+                            </figure>
+                            <h2 class="services__card__title">
+                                Aplicaciones Móviles
+                            </h2>
+                            <p class="services__card__description">
+                                Diseño, implementación y mantenimiento de aplicaciones moviles a medida para potenciar el crecimiento emresarial. Desde la gestión de negocio hasta el marketing publicitario.
+                            </p>
+                        </li>
+                        <li class="services__list__card">
+                            <figure class="services__card__img-container">
+                                <img src="public/icons/hdd-stack.svg" alt="card__image" class="services__card__img">
+                            </figure>
+                            <h2 class="services__card__title">
+                                Despliegue en la web
+                            </h2>
+                            <p class="services__card__description">
+                                Ofrecemos mentoría para encontrar el mejor servicio de hosting y VPS adaptado a sus necesidades. Además del despliegue completo de aplicaciones en la nube y su posterior mantenimiento.
+                            </p>
+                        </li>
+                    </ul>
+                </article>
+            </section>
+       </section>
+    </main>
+
+    <script type="module" src="code/main.js"></script>
+</body>
+</html>
