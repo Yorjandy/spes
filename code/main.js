@@ -11,7 +11,7 @@ mobile_menu_btn.addEventListener('click', () => {
 const btn__left = document.getElementById("carrucel__btn__left")
 const btn__right = document.getElementById("carrucel__btn__right")
 
-let carrucel__items__number = 3
+let carrucel__items__number = 5
 let carrucel__items__counter = 1
 
 btn__left.addEventListener("click", () => {

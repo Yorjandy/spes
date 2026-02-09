@@ -699,6 +699,7 @@ hr {
 .projects__header__description {
     color: var(--gris-medio);
     font-size: 18px;
+    text-align: center;
 }
 
 .projects__container {
@@ -766,7 +767,7 @@ hr {
 /*estilos de la pagina de contactos para la version desktop*/
 .curriculum__container {
     display: flex;
-    height: 400px;
+    height: max-content;
     align-items: center;
     justify-content: space-evenly;
     flex-wrap: wrap;
@@ -843,11 +844,64 @@ hr {
     display: none;
     align-items: center;
     flex-direction: column;
-    padding: 30px;
+    padding: 30px 80px;
+    gap: 25px;
 }
 
 .carrucel__item--active {
     display: flex;
+}
+
+.carrucel__item__image__container {
+    border-radius:  50%;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--verde-esmeralda);
+    box-shadow: 0 0 5px var(--sombra-fuerte);
+}
+.carrucel__item__img {
+    width: 85%;
+}
+
+.carrucel__item__name span {
+    color: var(--verde-oscuro);
+}
+
+.carrucel__item__email {
+    color: var(--verde-oscuro);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px;
+    border: transparent solid thin;
+}
+.carrucel__item__email:hover{
+    border: var(--verde-oscuro) solid thin;
+    border-radius: 7px;
+
+}
+
+.carrucel__item__description {
+    text-align: center;
+    font-size: 14px;
+    color: var(--gris-medio);
+}
+
+.carrucel__item__curriculum {
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    border-radius: 7px;
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+    font-size: 14px;
+    font-weight: 500;
+}
+.carrucel__item__curriculum:hover {
+    background-color: var(--blanco);
+    color: var(--verde-oscuro);
 }
 
 .contacts__container {
@@ -1078,7 +1132,7 @@ hr {
 
     .curriculum__carrucel{ 
         width: 100%;
-        height: 400px;
+        height: max-content
     }
 
     .carrucel__btn__img {
@@ -1091,6 +1145,10 @@ hr {
 
     #carrucel__btn__right {
         right: 10px;
+    }
+
+    .carrucel__item {
+        padding: 30px 40px;
     }
     
 }
